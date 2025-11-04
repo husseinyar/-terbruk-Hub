@@ -1,3 +1,190 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-background",
+      "description": "Assortment of various reusable materials",
+      "imageUrl": "https://images.unsplash.com/photo-1645344933650-51e65dc74dd2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxyZWNsYWltZWQlMjB3b29kfGVufDB8fHx8MTc2MjI3MTgyNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "reclaimed wood"
+    },
+    {
+      "id": "listing-1",
+      "description": "Old oak wood planks",
+      "imageUrl": "https://images.unsplash.com/photo-1597113366853-fea190b6cd82?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx3b29kJTIwcGxhbmtzfGVufDB8fHx8MTc2MjE5OTQ0N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wood planks"
+    },
+    {
+      "id": "listing-2",
+      "description": "Red bricks from a demolished wall",
+      "imageUrl": "https://images.unsplash.com/photo-1560208889-ead4246e57c7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxyZWQlMjBicmlja3N8ZW58MHx8fHwxNzYyMjYzOTI4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "red bricks"
+    },
+    {
+      "id": "listing-3",
+      "description": "Vintage ceramic tiles",
+      "imageUrl": "https://images.unsplash.com/photo-1541320779116-ec4a3d4692bc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjZXJhbWljJTIwdGlsZXN8ZW58MHx8fHwxNzYyMjcxODI0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ceramic tiles"
+    },
+    {
+      "id": "listing-4",
+      "description": "Antique wooden door",
+      "imageUrl": "https://images.unsplash.com/photo-1542020383883-6c6b2a343807?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx3b29kZW4lMjBkb29yfGVufDB8fHx8MTc2MjIyMzA3N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wooden door"
+    },
+    {
+      "id": "listing-5",
+      "description": "Scrap metal pieces",
+      "imageUrl": "https://images.unsplash.com/photo-1638983851342-63e1aa939a7a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzY3JhcCUyMG1ldGFsfGVufDB8fHx8MTc2MjI3MTgyNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "scrap metal"
+    },
+    {
+      "id": "listing-6",
+      "description": "Reclaimed barn wood",
+      "imageUrl": "https://images.unsplash.com/photo-1683919389618-25cd1d217375?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxiYXJuJTIwd29vZHxlbnwwfHx8fDE3NjIyNzE4MjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "barn wood"
+    },
+    {
+      "id": "listing-7",
+      "description": "Old window frames",
+      "imageUrl": "https://images.unsplash.com/photo-1509644851169-2acc08aa25b5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3aW5kb3clMjBmcmFtZXN8ZW58MHx8fHwxNzYyMjcxODI0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "window frames"
+    },
+    {
+      "id": "listing-8",
+      "description": "Mid-century modern armchair",
+      "imageUrl": "https://images.unsplash.com/photo-1611967164521-abae8fba4668?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxhcm1jaGFpcnxlbnwwfHx8fDE3NjIyNzE4MjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "armchair"
+    },
+    {
+      "id": "listing-9",
+      "description": "Slate roofing tiles",
+      "imageUrl": "https://images.unsplash.com/photo-1675784045787-a4ac5a8bada9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxyb29maW5nJTIwdGlsZXN8ZW58MHx8fHwxNzYyMjcxODI1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "roofing tiles"
+    },
+    {
+      "id": "listing-10",
+      "description": "Pine floorboards",
+      "imageUrl": "https://images.unsplash.com/photo-1650974613928-67e40990afad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxmbG9vcmJvYXJkc3xlbnwwfHx8fDE3NjIyNzE4MjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "floorboards"
+    },
+    {
+      "id": "listing-11",
+      "description": "Cast iron bathtub",
+      "imageUrl": "https://images.unsplash.com/photo-1556228578-d3984a1f7e71?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxiYXRodHVifGVufDB8fHx8MTc2MjI3MTgyNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bathtub"
+    },
+    {
+      "id": "listing-12",
+      "description": "Pallets for projects",
+      "imageUrl": "https://images.unsplash.com/photo-1594914778686-ef7909432545?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwYWxsZXRzfGVufDB8fHx8MTc2MjI3MTgyNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pallets"
+    },
+    {
+      "id": "listing-13",
+      "description": "Assorted glass bottles",
+      "imageUrl": "https://images.unsplash.com/photo-1674066316180-c498cccb3f38?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxnbGFzcyUyMGJvdHRsZXN8ZW58MHx8fHwxNzYyMjcxODI0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "glass bottles"
+    },
+    {
+      "id": "listing-14",
+      "description": "Leftover paint cans",
+      "imageUrl": "https://images.unsplash.com/photo-1507126862589-0639b0024e37?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxwYWludCUyMGNhbnN8ZW58MHx8fHwxNzYyMjcxODI0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "paint cans"
+    },
+    {
+      "id": "listing-15",
+      "description": "Granite countertop slab",
+      "imageUrl": "https://images.unsplash.com/photo-1709751745503-bdef18219afc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxncmFuaXRlJTIwY291bnRlcnRvcHxlbnwwfHx8fDE3NjIyNzE4MjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "granite countertop"
+    },
+    {
+      "id": "listing-16",
+      "description": "Copper piping",
+      "imageUrl": "https://images.unsplash.com/photo-1645223584144-fcff071bae63?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y29wcGVyJTIwcGlwZXN8ZW58MHx8fHwxNzYyMjcxNTkyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "copper pipes"
+    },
+    {
+      "id": "listing-17",
+      "description": "Concrete blocks",
+      "imageUrl": "https://images.unsplash.com/photo-1565626424178-c699f6601afd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjb25jcmV0ZSUyMGJsb2Nrc3xlbnwwfHx8fDE3NjIyNDI5NDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "concrete blocks"
+    },
+    {
+      "id": "listing-18",
+      "description": "Old wooden crates",
+      "imageUrl": "https://images.unsplash.com/photo-1613251163765-c220d61fb635?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx3b29kZW4lMjBjcmF0ZXN8ZW58MHx8fHwxNzYyMjcxODI1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wooden crates"
+    },
+    {
+      "id": "listing-19",
+      "description": "Industrial steel beams",
+      "imageUrl": "https://images.unsplash.com/photo-1670996204535-c9c8ccb09ed8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzdGVlbCUyMGJlYW1zfGVufDB8fHx8MTc2MjI3MTgyNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "steel beams"
+    },
+    {
+      "id": "listing-20",
+      "description": "Vintage wallpaper rolls",
+      "imageUrl": "https://images.unsplash.com/photo-1512850183-6d7990f42385?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx3YWxscGFwZXJ8ZW58MHx8fHwxNzYyMjcxODI0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wallpaper"
+    },
+    {
+      "id": "user-1",
+      "description": "Avatar for user 1",
+      "imageUrl": "https://images.unsplash.com/photo-1540569014015-19a7be504e3a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjIxODcyNzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "user-2",
+      "description": "Avatar for user 2",
+      "imageUrl": "https://images.unsplash.com/photo-1540569014015-19a7be504e3a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjIxODcyNzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "user-3",
+      "description": "Avatar for user 3",
+      "imageUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjIxODcyNzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "user-4",
+      "description": "Avatar for user 4",
+      "imageUrl": "https://images.unsplash.com/photo-1535643302794-19c3804b874b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cGVyc29uJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzYyMTg3MjcwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "user-5",
+      "description": "Avatar for user 5",
+      "imageUrl": "https://images.unsplash.com/photo-1521119989659-a83eee488004?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjIxODcyNzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "user-6",
+      "description": "Avatar for user 6",
+      "imageUrl": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjIxODcyNzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "user-7",
+      "description": "Avatar for user 7",
+      "imageUrl": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjIxODcyNzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "user-8",
+      "description": "Avatar for user 8",
+      "imageUrl": "https://images.unsplash.com/photo-1521119989659-a83eee488004?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjIxODcyNzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "user-9",
+      "description": "Avatar for user 9",
+      "imageUrl": "https://images.unsplash.com/photo-1600180758890-6b94519a8ba6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjIxODcyNzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "user-10",
+      "description": "Avatar for user 10",
+      "imageUrl": "https://images.unsplash.com/photo-1590086782792-42dd2350140d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjIxODcyNzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    }
+  ]
 }

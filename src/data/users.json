@@ -1,0 +1,93 @@
+
+[
+  {
+    "id": "user-1",
+    "name": "Alice Johnson",
+    "email": "alice@example.com",
+    "avatarUrl": "https://picsum.photos/seed/u1/100/100",
+    "bio": "DIY enthusiast and weekend woodworker. Always on the lookout for unique pieces of wood for my projects.",
+    "preferences": "Looking for hardwoods like oak, maple, and walnut. Interested in reclaimed wood with character. Not interested in plastic or metal materials.",
+    "pastProjects": "Built a rustic coffee table from barn wood, and a set of handcrafted shelves."
+  },
+  {
+    "id": "user-2",
+    "name": "Bob Smith",
+    "email": "bob@example.com",
+    "avatarUrl": "https://picsum.photos/seed/u2/100/100",
+    "bio": "Professional contractor specializing in sustainable building. I source reclaimed materials for my clients.",
+    "preferences": "Mainly interested in structural materials like bricks, concrete blocks, and steel beams. Also need large quantities of flooring and tiles.",
+    "pastProjects": "Renovated a downtown loft using reclaimed bricks and industrial steel. Built a deck using composite materials."
+  },
+  {
+    "id": "user-3",
+    "name": "Charlie Brown",
+    "email": "charlie@example.com",
+    "avatarUrl": "https://picsum.photos/seed/u3/100/100",
+    "bio": "Artist and sculptor. I create installations from found objects and discarded materials.",
+    "preferences": "Looking for interesting shapes and textures. Scrap metal, old pipes, colorful glass, and uniquely shaped plastics are all useful. Less interested in standard building materials.",
+    "pastProjects": "Created a large-scale sculpture from scrap metal for a city park. Designed a mosaic from broken tiles and glass."
+  },
+  {
+    "id": "user-4",
+    "name": "Diana Prince",
+    "email": "diana@example.com",
+    "avatarUrl": "https://picsum.photos/seed/u4/100/100",
+    "bio": "Interior designer with a passion for vintage and retro styles. Love finding antique hardware and furniture to restore.",
+    "preferences": "I need vintage furniture, old doors, window frames, and unique hardware like doorknobs and hinges. Mid-century modern style is a plus.",
+    "pastProjects": "Restored a Victorian house with period-appropriate doors and windows. Furnished an apartment with restored mid-century pieces."
+  },
+  {
+    "id": "user-5",
+    "name": "Evan Wright",
+    "email": "evan@example.com",
+    "avatarUrl": "https://picsum.photos/seed/u5/100/100",
+    "bio": "Home gardener and landscaper. I build planters, trellises, and other garden structures from recycled materials.",
+    "preferences": "Looking for materials for outdoor use: wooden pallets, stones, bricks, and old containers that can be used as planters. Not interested in indoor furniture.",
+    "pastProjects": "Built a vertical garden from wooden pallets. Created a garden path with reclaimed bricks."
+  },
+{
+    "id": "user-6",
+    "name": "Fiona Green",
+    "email": "fiona@example.com",
+    "avatarUrl": "https://picsum.photos/seed/u6/100/100",
+    "bio": "Textile artist and quilter. I incorporate non-traditional materials into my work.",
+    "preferences": "Searching for fabrics, leather, and interesting textiles. Also interested in vintage wallpaper and other pattern-heavy materials.",
+    "pastProjects": "Created a mixed-media quilt using fabric scraps and pieces of vintage wallpaper."
+  },
+  {
+    "id": "user-7",
+    "name": "George Miller",
+    "email": "george@example.com",
+    "avatarUrl": "https://picsum.photos/seed/u7/100/100",
+    "bio": "Student of architecture, focused on sustainable design principles.",
+    "preferences": "Researching innovative uses for common waste materials. Interested in plastics, composites, and anything that can be repurposed for insulation or facade design.",
+    "pastProjects": "Designed a small shelter prototype using plastic bottles as a building material."
+  },
+  {
+    "id": "user-8",
+    "name": "Hannah Abbott",
+    "email": "hannah@example.com",
+    "avatarUrl": "https://picsum.photos/seed/u8/100/100",
+    "bio": "Set designer for a local theater. I need a wide variety of materials to build scenery.",
+    "preferences": "Anything and everything! Large wood planks, furniture, paint, fabrics, props. The more eclectic, the better. Short-term availability is key.",
+    "pastProjects": "Built a medieval castle set from plywood and styrofoam. Designed a 1920s jazz club interior."
+  },
+  {
+    "id": "user-9",
+    "name": "Ian Vance",
+    "email": "ian@example.com",
+    "avatarUrl": "https://picsum.photos/seed/u9/100/100",
+    "bio": "Restoration hobbyist. I enjoy fixing up old electronics and machinery.",
+    "preferences": "Looking for metal components, old machine parts, wires, and casings. Not interested in wood or textiles.",
+    "pastProjects": "Restored a 1950s radio to working condition. Built a kinetic sculpture from old computer parts."
+  },
+  {
+    "id": "user-10",
+    "name": "Jane Doe",
+    "email": "jane@example.com",
+    "avatarUrl": "https://picsum.photos/seed/u10/100/100",
+    "bio": "New homeowner looking to do some budget-friendly renovations.",
+    "preferences": "Basic materials needed: kitchen cabinets, bathroom fixtures like sinks and tubs, flooring, and paint. Good condition is important.",
+    "pastProjects": "Just starting my renovation journey!"
+  }
+]

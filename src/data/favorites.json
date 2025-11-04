@@ -1,0 +1,22 @@
+
+[
+  { "userId": "user-1", "listingId": "listing-6" },
+  { "userId": "user-1", "listingId": "listing-4" },
+  { "userId": "user-1", "listingId": "listing-18" },
+  { "userId": "user-1", "listingId": "listing-10" },
+  { "userId": "user-1", "listingId": "listing-1" },
+  { "userId": "user-2", "listingId": "listing-17" },
+  { "userId": "user-2", "listingId": "listing-2" },
+  { "userId": "user-2", "listingId": "listing-9" },
+  { "userId": "user-2", "listingId": "listing-19" },
+  { "userId": "user-2", "listingId": "listing-15" },
+  { "userId": "user-3", "listingId": "listing-5" },
+  { "userId": "user-3", "listingId": "listing-13" },
+  { "userId": "user-3", "listingId": "listing-16" },
+  { "userId": "user-4", "listingId": "listing-3" },
+  { "userId": "user-4", "listingId": "listing-7" },
+  { "userId": "user-4", "listingId": "listing-8" },
+  { "userId": "user-4", "listingId": "listing-20" },
+  { "userId": "user-5", "listingId": "listing-12" },
+  { "userId": "user-5", "listingId": "listing-2" }
+]
