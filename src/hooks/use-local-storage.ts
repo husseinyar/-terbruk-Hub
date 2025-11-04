@@ -4,7 +4,7 @@ import { useState, useEffect, useCallback } from 'react';
 
 type SetValue<T> = (value: T | ((val: T) => T)) => void;
 
-export function useLocalStorage<T>(key: string, initialValue: T): [T, SetValue<T>] {
+function useLocalStorage<T>(key: string, initialValue: T): [T, SetValue<T>] {
   const readValue = useCallback((): T => {
     if (typeof window === 'undefined') {
       return initialValue;
@@ -44,3 +44,5 @@ export function useLocalStorage<T>(key: string, initialValue: T): [T, SetValue<T
 
   return [storedValue, setValue];
 }
+
+export { useLocalStorage };
