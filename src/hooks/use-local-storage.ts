@@ -21,11 +21,12 @@ function useLocalStorage<T>(key: string, initialValue: T): [T, SetValue<T>] {
 
   const [storedValue, setStoredValue] = useState<T>(initialValue);
 
-  const setValue: SetValue<T> = useCallback(value => {
+  const setValue: SetValue<T> = value => {
     if (typeof window == 'undefined') {
       console.warn(
         `Tried setting localStorage key “${key}” even though environment is not a client`
       );
+      return;
     }
 
     try {
@@ -35,12 +36,22 @@ function useLocalStorage<T>(key: string, initialValue: T): [T, SetValue<T>] {
     } catch (error) {
       console.warn(`Error setting localStorage key “${key}”:`, error);
     }
-  }, [key, storedValue]);
+  };
 
   useEffect(() => {
     setStoredValue(readValue());
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
+  
+  useEffect(() => {
+    const handleStorageChange = (event: StorageEvent) => {
+      if (event.key === key) {
+        setStoredValue(readValue());
+      }
+    };
+    window.addEventListener("storage", handleStorageChange);
+    return () => window.removeEventListener("storage", handleStorageChange);
+  }, [key, readValue]);
 
   return [storedValue, setValue];
 }
