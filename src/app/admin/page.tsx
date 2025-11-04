@@ -18,7 +18,7 @@ import { Button } from '@/components/ui/button';
 import { MoreHorizontal, Edit, Trash2 } from 'lucide-react';
 import type { Listing, User } from '@/lib/types';
 import { Badge } from '@/components/ui/badge';
-import { placeholderImages } from '@/lib|/placeholder-images';
+import { placeholderImages } from '@/lib/placeholder-images';
 
 export default async function AdminPage() {
   const listings = await getListings();
