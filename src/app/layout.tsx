@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { AuthProvider } from '@/components/auth/auth-provider';
+import ClientProviders from '@/components/layout/client-providers';
 import Header from '@/components/layout/header';
 import { Toaster } from '@/components/ui/toaster';
 import { cn } from '@/lib/utils';
@@ -29,11 +29,10 @@ export default function RootLayout({
         />
       </head>
       <body className={cn('font-body antialiased min-h-screen bg-background flex flex-col')}>
-        <AuthProvider>
+        <ClientProviders>
           <Header />
           <main className="flex-grow">{children}</main>
-          {/* A simple footer could be added here if needed */}
-        </AuthProvider>
+        </ClientProviders>
         <Toaster />
       </body>
     </html>
